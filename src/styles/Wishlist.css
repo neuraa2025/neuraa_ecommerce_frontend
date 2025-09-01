@@ -1,0 +1,128 @@
+.wishlist {
+  padding: 6rem 2rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.wishlist h2 {
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  text-align: center;
+  font-weight: 700;
+}
+
+.wishlist-items {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.wishlist-item {
+  display: flex;
+  align-items: center;
+  background-color: var(--card-background-color);
+  border: 1px solid var(--border-color);
+  padding: 1.5rem;
+  border-radius: 10px;
+  gap: 1.5rem;
+}
+
+.wishlist-item-image {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.wishlist-item-details {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.wishlist-item-details h3 {
+  font-size: 1.25rem;
+  margin: 0;
+  font-weight: 500;
+}
+
+.wishlist-item-price {
+  font-size: 1.1rem;
+  color: var(--primary-accent-color);
+}
+
+.view-details {
+  font-size: 0.9rem;
+  color: var(--primary-accent-color);
+  text-decoration: none;
+  transition: color 0.3s ease;
+  font-weight: 500;
+}
+
+.view-details:hover {
+  text-decoration: underline;
+}
+
+.wishlist-actions {
+  display: flex;
+  gap: 0.75rem;
+  margin-left: auto;
+  flex-wrap: wrap;
+}
+
+.wishlist-actions button {
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.move-to-cart {
+  background-color: var(--primary-accent-color);
+  color: white;
+}
+
+.move-to-cart:hover {
+  background-color: var(--secondary-accent-color);
+}
+
+.remove-item {
+  background-color: var(--background-color);
+  color: var(--text-color);
+  border: 1px solid var(--border-color);
+}
+
+.remove-item:hover {
+  background-color: #e0e0e0;
+}
+
+.empty-wishlist {
+  text-align: center;
+  padding: 3rem 0;
+}
+
+.empty-wishlist p {
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+  color: #555;
+}
+
+.shop-now {
+  display: inline-block;
+  padding: 0.8rem 2rem;
+  background-color: var(--primary-accent-color);
+  color: white;
+  text-decoration: none;
+  border-radius: 50px;
+  font-size: 1.1rem;
+  font-weight: 500;
+  transition: background-color 0.3s ease;
+}
+
+.shop-now:hover {
+  background-color: var(--secondary-accent-color);
+}
